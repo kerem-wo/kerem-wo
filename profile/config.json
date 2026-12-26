@@ -1,0 +1,128 @@
+{
+  "username": "kerem-wo",
+  "shortName": "KEREM",
+  "role": "Full stack developer who builds web apps",
+  "location": "Kastamonu, Türkiye",
+  "avatar": "profile/avatar.jpg",
+  "avatarMode": "logo",
+  "about": [
+    {
+      "message": "building full stack QR menu & restaurant web apps",
+      "date": "today"
+    },
+    {
+      "message": "crafting smooth UI motion with Framer Motion & GSAP",
+      "date": "this week"
+    },
+    {
+      "message": "shipped corexe — modern gaming storefront & checkout UI",
+      "date": "Feb 2026"
+    },
+    {
+      "message": "launched keremcvblog animated portfolio with Next.js",
+      "date": "Nov 2025"
+    },
+    {
+      "message": "built text-summarizer-v1.0 for image & text summaries",
+      "date": "Apr 2025"
+    },
+    {
+      "message": "init: joined GitHub & started building on the web",
+      "date": "2020"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Prisma", "slug": "prisma" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Socket.IO", "slug": "socketdotio" },
+    { "name": "Framer Motion", "slug": "framer" },
+    { "name": "GSAP", "slug": "gsap" },
+    { "name": "Python", "slug": "python" },
+    { "name": "C#", "slug": "csharp" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS", "slug": "css" },
+    { "name": "Git", "slug": "git" }
+  ],
+  "projects": [
+    {
+      "name": "corexe",
+      "url": "https://github.com/kerem-wo/corexe",
+      "description": "Modern dark-blur storefront for gaming accounts, UC and social sales with GSAP motion.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["GSAP", "Storefront", "UI"]
+    },
+    {
+      "name": "keremcvblog",
+      "url": "https://github.com/kerem-wo/keremcvblog",
+      "description": "Animated developer portfolio built with Next.js, Framer Motion and GSAP.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Next.js", "Framer Motion", "Portfolio"]
+    },
+    {
+      "name": "text-summarizer-v1.0",
+      "url": "https://github.com/kerem-wo/text-summarizer-v1.0",
+      "description": "Smart image and text summarizer built in Python.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Python", "Summarizer", "Utility"]
+    },
+    {
+      "name": "lastqr",
+      "url": "https://github.com/kerem-wo/lastqr",
+      "description": "Web-based restaurant QR menu app built with React, Next.js and Tailwind CSS.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Next.js", "Tailwind CSS", "QR Menu"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sublabel": "@kerem-wo",
+      "url": "https://github.com/kerem-wo",
+      "icon": "github"
+    },
+    {
+      "label": "Repositories",
+      "sublabel": "all public repos",
+      "url": "https://github.com/kerem-wo?tab=repositories",
+      "icon": "code"
+    },
+    {
+      "label": "Portfolio",
+      "sublabel": "keremcvblog",
+      "url": "https://github.com/kerem-wo/keremcvblog",
+      "icon": "globe"
+    },
+    {
+      "label": "Email",
+      "sublabel": "enesturkoglu14@gmail.com",
+      "url": "mailto:enesturkoglu14@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
